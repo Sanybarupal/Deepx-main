@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no">
+    <title>DeepX Design | Elite UI/UX Collective</title>
+    
+    <script>
+      window.process = { env: { API_KEY: "" } };
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Poppins', 'sans-serif'],
+              serif: ['Playfair Display', 'serif'],
+            },
+            colors: {
+              brand: {
+                50: '#eff6ff', 100: '#dbeafe', 200: '#bfdbfe', 300: '#93c5fd', 400: '#60a5fa',
+                500: '#3b82f6', 600: '#2563eb', 700: '#1d4ed8', 800: '#1e40af', 900: '#1e3a8a', 950: '#172554',
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@18.3.1",
+    "react-dom": "https://esm.sh/react-dom@18.3.1",
+    "react-dom/client": "https://esm.sh/react-dom@18.3.1/client",
+    "framer-motion": "https://esm.sh/framer-motion@11.11.17?deps=react@18.3.1",
+    "lucide-react": "https://esm.sh/lucide-react@0.460.0?deps=react@18.3.1",
+    "@google/genai": "https://esm.sh/@google/genai",
+    "react-dom/": "https://esm.sh/react-dom@18.3.1/",
+    "react/": "https://esm.sh/react@18.3.1/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-white dark:bg-slate-950 overflow-x-hidden selection:bg-brand-600 selection:text-white font-sans transition-colors duration-700">
+    <div id="root">
+      <div id="dx-loader" style="height: 100vh; display: flex; align-items: center; justify-content: center; background: #fff; font-family: 'Poppins', sans-serif;">
+        <div style="text-align: center;">
+          <div style="width: 44px; height: 44px; border: 2.5px solid #f3f3f3; border-top: 2.5px solid #2563eb; border-radius: 50%; animation: dx-spin 0.6s cubic-bezier(0.4, 0, 0.2, 1) infinite; margin: 0 auto 24px;"></div>
+          <div style="font-weight: 800; letter-spacing: 0.3em; color: #0f172a; text-transform: uppercase; font-size: 11px;">DeepX Studio</div>
+          <div style="color: #64748b; font-size: 9px; margin-top: 8px; letter-spacing: 0.1em; font-weight: 500;">Establishing Creative Link...</div>
+        </div>
+      </div>
+      <style>
+        @keyframes dx-spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+      </style>
+    </div>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
